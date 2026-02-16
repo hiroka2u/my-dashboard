@@ -34,12 +34,12 @@
 
 1. **ファイルをダウンロード**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/my-dashboard.git
+   git clone https://github.com/hiroka2u/my-dashboard.git
    cd my-dashboard
    ```
 
 2. **ブラウザで開く**
-   - `dashboard.html` をダブルクリックするか、ブラウザにドラッグ&ドロップ
+   - `index.html` をダブルクリックするか、ブラウザにドラッグ&ドロップ
    - または、お気に入りのブラウザで直接開く
 
 3. **位置情報の許可**
@@ -57,7 +57,7 @@
 ## 💡 カスタマイズ
 
 ### デフォルトの場所を変更
-`dashboard.html` の以下の部分を編集してください：
+`index.html` の以下の部分を編集してください：
 
 ```javascript
 // デフォルト: 東京
@@ -81,8 +81,8 @@ background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
 
 ## 🌐 デモ
 
-GitHub Pagesでホストする場合は、以下のURLでアクセスできます：
-`https://YOUR_USERNAME.github.io/my-dashboard/`
+GitHub Pagesでホストしています。以下のURLでアクセスできます：
+🔗 https://hiroka2u.github.io/my-dashboard/
 
 ## 🛠️ 技術スタック
 
